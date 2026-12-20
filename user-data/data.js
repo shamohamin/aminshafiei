@@ -43,8 +43,21 @@ const data ={
   ],
   "experience": [
     {
+      "title": "Huawei",
+      "duration": "Aug 2026 - Present",
+      "subtitle": "Senior Software Engineer",
+      "details": [
+        "Contributing to the Agentic AI inference stack, working across SGLang, Miles/Megatron, and tokenization frameworks (Hugging Face Tokenizers and Gigatoken) to optimize LLM training and inference workloads on ARM-based Kunpeng architectures.",
+        "Optimized SGLang for Agentic AI workloads by integrating Gigatoken as a replacement for Hugging Face Tokenizers, achieving up to 50× faster tokenization. Enhanced SGLang’s Radix Tree prefix matching, reducing lookup latency from 300 ms to 11 ms.",
+        "Optimized Gigatoken for Huawei Kunpeng ARM processors using architecture-specific SIMD instructions (SVEandCRC), achieving up to 30% performance improvement through low-level CPU optimizations and systematic benchmarking.",
+        "Developing and benchmarking distributed model weight synchronization between training (Megatron/Miles) and inference (SGLang) engines, investigating RDMA/RoCE transfers (Mooncake), PCIe bandwidth and latency, and GPU-to-host memory data paths."
+      ],
+      "tags": ["Agentic AI", "SGLang", "AgentRL", "Inference", "System Performance", "Pytorch", "SIMD"],
+      "icon": "money"
+    },
+    {
       "title": "Fortinet",
-      "duration": "2025 - Present",
+      "duration": "Jul 2025 - May 2026",
       "subtitle": "Intermediate Software Engineer",
       "details": [
         "Optimized Certificate Inspection traffic by implementing an eBPF sockmap (SK_SKB hook) redirection that bypasses the userspace proxy after TLS handshake completion, enabling direct kernel-level TCP socket splicing and projecting a 25% improvement in latency and performance.",
